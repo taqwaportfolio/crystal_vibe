@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eaf4">
+  <title>Crystal Vibe | Handmade with Love</title>
+  <style>
+    :root{--pink:#f5dce9;--pink2:#fbeef5;--lav:#e8def7;--lav2:#f3effb;--ink:#59465f;--muted:#8b7890;--white:#fffdfd;--accent:#b78bc8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--white)}
+    a{color:inherit;text-decoration:none}.announcement{text-align:center;background:var(--lav);padding:9px 14px;font:12px Arial,sans-serif;letter-spacing:1.5px}
+    header{position:sticky;top:0;z-index:5;background:#fffdfdeF;backdrop-filter:blur(10px);border-bottom:1px solid #f1e6f0}
+    .nav{max-width:1120px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-size:25px;letter-spacing:2px;font-weight:bold}.logo span{color:#bd8ebd}
+    nav{display:flex;gap:25px;font:13px Arial,sans-serif;color:#75637b}nav a:hover{color:#bd8ebd}
+    .hero{min-height:530px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:65px max(6vw,24px);background:linear-gradient(120deg,#fdf1f6,#f0eafa)}
+    .eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a47eaa}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.04;font-weight:normal;margin:18px 0}
+    h1 em{color:#b98dc5;font-style:italic}.hero p{font:15px/1.8 Arial,sans-serif;color:#806f86;max-width:430px}
+    .button{display:inline-block;margin-top:18px;padding:14px 25px;background:#b88fc5;color:white;border-radius:30px;font:12px Arial,sans-serif;letter-spacing:1px;transition:.2s}
+    .button:hover{transform:translateY(-2px);background:#a77bb5}
+    .hero-art{min-height:350px;border-radius:48% 48% 18px 18px;background:radial-gradient(circle at 50% 42%,#fff 0 18%,transparent 19%),linear-gradient(145deg,#eadcf4,#f5dce9);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .hero-art:before,.hero-art:after{content:"✧";position:absolute;color:#fff;font-size:45px}.hero-art:before{top:14%;left:17%}.hero-art:after{right:16%;bottom:18%;font-size:34px}
+    .bag{width:205px;height:170px;border-radius:35px 35px 23px 23px;background:linear-gradient(135deg,#fff8fc,#d8c1e8);box-shadow:0 24px 45px #a58bb344;position:relative;display:flex;align-items:center;justify-content:center;color:#b18bb9;font-size:35px}
+    .bag:before{content:"";position:absolute;width:100px;height:70px;border:9px solid #e9d9ef;border-bottom:0;border-radius:60px 60px 0 0;top:-55px}
+    .bag:after{content:"CRYSTAL";position:absolute;bottom:27px;font:10px Arial,sans-serif;letter-spacing:3px;color:#9f7ca9}
+    section{max-width:1120px;margin:auto;padding:75px 22px}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:38px;font-weight:normal;margin:10px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted)}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:#fff;border:1px solid #f1e6f0;border-radius:18px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 15px 35px #9c7fa51a}
+    .product-art{height:235px;display:grid;place-items:center;font-size:75px;background:linear-gradient(140deg,#f9e9f1,#eee6fa)}.product:nth-child(2) .product-art{background:linear-gradient(140deg,#f0e8fb,#f9e8f0)}.product:nth-child(3) .product-art{background:linear-gradient(140deg,#fbeaf2,#e9e0f7)}
+    .product-info{padding:18px}.product-info h3{font-size:20px;font-weight:normal;margin:0 0 8px}.product-info p{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin:0 0 12px}.price{font:12px Arial,sans-serif;color:#a47eaa;letter-spacing:1px}
+    .about{background:var(--pink2);max-width:none}.about-inner{max-width:850px;margin:auto;text-align:center;padding:0 22px}.about h2{font-size:38px;font-weight:normal}.about p{font:15px/1.9 Arial,sans-serif;color:#806f86}
+    .contact{text-align:center}.contact h2{font-size:38px;font-weight:normal}.contact p{font:14px Arial,sans-serif;color:var(--muted);line-height:1.8}
+    footer{text-align:center;background:var(--lav2);padding:24px;font:12px Arial,sans-serif;color:#8a7890}
+    @media(max-width:700px){.nav{flex-wrap:wrap}.nav nav{order:3;width:100%;justify-content:center;gap:16px}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:290px}.products{grid-template-columns:1fr}.product-art{height:220px}section{padding:58px 18px}}
+  </style>
+</head>
+<body>
+  <div class="announcement">HANDMADE WITH LOVE · UNIQUE PIECES, JUST FOR YOU</div>
+  <header><div class="nav">
+    <a class="logo" href="#home">CRYSTAL <span>VIBE</span></a>
+    <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <div class="hero" id="home">
+      <div>
+        <div class="eyebrow">A little sparkle, a lot of love</div>
+        <h1>Made to shine.<br><em>Made for you.</em></h1>
+        <p>Discover handmade crystal and beaded bags, thoughtfully created to add a special touch to every moment.</p>
+        <a class="button" href="#collection">EXPLORE THE COLLECTION</a>
+      </div>
+      <div class="hero-art" aria-label="Decorative pastel handmade bag illustration"><div class="bag">✧</div></div>
+    </div>
+    <section id="collection">
+      <div class="section-head"><div class="eyebrow">The little things matter</div><h2>Our Collection</h2><p>Handmade details. One-of-a-kind charm.</p></div>
+      <div class="products">
+        <article class="product"><div class="product-art">👜</div><div class="product-info"><h3>Crystal Evening Bag</h3><p>A sparkling statement piece for your special moments.</p><div class="price">PRICE: ASK US</div></div></article>
+        <article class="product"><div class="product-art">✨</div><div class="product-info"><h3>Pearl Beaded Bag</h3><p>Soft elegance with delicate handmade details.</p><div class="price">PRICE: ASK US</div></div></article>
+        <article class="product"><div class="product-art">💜</div><div class="product-info"><h3>Custom Creation</h3><p>Your idea, your colors, your very own design.</p><div class="price">MADE TO ORDER</div></div></article>
+      </div>
+    </section>
+    <div class="about" id="about"><div class="about-inner" style="padding-top:65px;padding-bottom:65px">
+      <div class="eyebrow">A handmade kind of magic</div><h2>Every piece tells a story.</h2>
+      <p>At Crystal Vibe, we believe the sweetest details make the biggest difference. Each piece is handmade with care, creativity, and a little sparkle — so you can carry something truly unique.</p>
+    </div></div>
+    <section class="contact" id="contact"><div class="eyebrow">We'd love to hear from you</div><h2>Let's create something lovely.</h2><p>Have a question or a custom idea?<br>Get in touch with us to ask about products and orders.</p><a class="button" href="mailto:hello@example.com?subject=Crystal%20Vibe%20Order">CONTACT US</a><p style="font-size:11px;margin-top:16px">The contact email is a placeholder and should be replaced with your own.</p></section>
+  </main>
+  <footer>© 2026 CRYSTAL VIBE · HANDMADE WITH LOVE</footer>
+</body>
+</html>
